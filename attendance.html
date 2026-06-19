@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance Management</title>
+<link rel="stylesheet" href="attendance.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Attendance Management</h1>
+
+<div class="top-panel">
+<input type="text" id="studentName" placeholder="Student Name">
+<select id="status">
+<option>Present</option>
+<option>Absent</option>
+</select>
+<button onclick="markAttendance()">Mark Attendance</button>
+</div>
+
+<input type="text" id="searchAttendance" placeholder="Search Attendance" onkeyup="searchAttendance()">
+
+<table id="attendanceTable">
+<thead>
+<tr>
+<th>Student</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+
+</div>
+
+<script src="attendance.js"></script>
+
+</body>
+</html>

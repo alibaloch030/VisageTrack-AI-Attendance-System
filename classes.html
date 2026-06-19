@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Class Management</title>
+<link rel="stylesheet" href="classes.css">
+</head>
+<body>
+<div class="container">
+<h1>Class Management</h1>
+
+<div class="form-box">
+<input type="text" id="className" placeholder="Class Name">
+<input type="text" id="department" placeholder="Department">
+<input type="text" id="semester" placeholder="Semester">
+<input type="text" id="teacher" placeholder="Assigned Teacher">
+<button onclick="addClass()">Add Class</button>
+</div>
+
+<input type="text" id="searchClass" placeholder="Search Class" onkeyup="searchClass()">
+
+<table id="classTable">
+<thead>
+<tr>
+<th>Class</th>
+<th>Department</th>
+<th>Semester</th>
+<th>Teacher</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+
+<script src="classes.js"></script>
+</body>
+</html>

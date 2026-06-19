@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports & Analytics</title>
+<link rel="stylesheet" href="reports.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+<h1>Reports & Analytics</h1>
+
+<div class="cards">
+<div class="card"><h3>Total Students</h3><span>150</span></div>
+<div class="card"><h3>Present Today</h3><span>132</span></div>
+<div class="card"><h3>Absent Today</h3><span>18</span></div>
+<div class="card"><h3>Defaulters</h3><span>8</span></div>
+</div>
+
+<div class="actions">
+<button onclick="exportCSV()">Export CSV</button>
+<button onclick="exportPDF()">Export PDF</button>
+</div>
+
+<canvas id="attendanceChart"></canvas>
+
+</div>
+
+<script src="reports.js"></script>
+</body>
+</html>

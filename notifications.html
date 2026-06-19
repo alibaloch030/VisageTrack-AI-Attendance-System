@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notification Center</title>
+<link rel="stylesheet" href="notifications.css">
+</head>
+<body>
+
+<div class="container">
+<h1>Parent Notification Center</h1>
+
+<div class="notification-card success">
+<h3>Attendance Marked</h3>
+<p>Ahmed marked Present. Parent notified.</p>
+</div>
+
+<div class="notification-card warning">
+<h3>Low Attendance Alert</h3>
+<p>Ali attendance below 75%.</p>
+</div>
+
+<div class="notification-card info">
+<h3>Email Sent</h3>
+<p>Monthly report emailed to parent.</p>
+</div>
+
+<button onclick="sendNotification()">Send Test Notification</button>
+
+<div id="result"></div>
+
+</div>
+
+<script src="notifications.js"></script>
+
+</body>
+</html>

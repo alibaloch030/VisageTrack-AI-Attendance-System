@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>User Management</title>
+<link rel="stylesheet" href="users-management.css">
+</head>
+<body>
+<div class="container">
+<h1>User Management</h1>
+
+<div class="form-box">
+<input type="text" id="userName" placeholder="Full Name">
+<select id="role">
+<option>Admin</option>
+<option>Teacher</option>
+<option>Student</option>
+<option>Parent</option>
+</select>
+<button onclick="addUser()">Add User</button>
+</div>
+
+<input type="text" id="searchUser" placeholder="Search User" onkeyup="searchUser()">
+
+<table id="userTable">
+<thead>
+<tr>
+<th>Name</th>
+<th>Role</th>
+<th>Status</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+<script src="users-management.js"></script>
+</body>
+</html>

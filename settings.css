@@ -1,0 +1,9 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI}
+body{background:#0f172a;color:white;padding:30px;transition:.4s}
+.container{max-width:900px;margin:auto}
+h1{text-align:center;margin-bottom:25px}
+.card{background:#1e293b;padding:20px;border-radius:15px;margin-bottom:20px}
+input{width:100%;padding:12px;margin-top:10px;border:none;border-radius:8px}
+button{padding:12px 20px;background:#2563eb;color:white;border:none;border-radius:8px;cursor:pointer}
+button:hover{background:#1d4ed8}
+.light-theme{background:#f1f5f9;color:black}

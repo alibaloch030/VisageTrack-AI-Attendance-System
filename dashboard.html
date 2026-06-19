@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VisageTrack Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="sidebar">
+<h2>VisageTrack</h2>
+<ul>
+<li>Dashboard</li>
+<li>Students</li>
+<li>Teachers</li>
+<li>Parents</li>
+<li>Attendance</li>
+<li>Reports</li>
+</ul>
+</div>
+
+<div class="main">
+<h1>Dashboard</h1>
+
+<div class="cards">
+<div class="card"><h3>Total Students</h3><span id="students">0</span></div>
+<div class="card"><h3>Total Teachers</h3><span id="teachers">0</span></div>
+<div class="card"><h3>Attendance Today</h3><span id="attendance">0</span></div>
+<div class="card"><h3>Defaulters</h3><span id="defaulters">0</span></div>
+</div>
+
+<canvas id="myChart"></canvas>
+</div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parent Management</title>
+<link rel="stylesheet" href="parents.css">
+</head>
+<body>
+<div class="container">
+<h1>Parent Management</h1>
+
+<div class="form-box">
+<input type="text" id="parentName" placeholder="Parent Name">
+<input type="text" id="phone" placeholder="Phone Number">
+<input type="email" id="email" placeholder="Email Address">
+<button onclick="addParent()">Add Parent</button>
+</div>
+
+<input type="text" id="searchParent" placeholder="Search Parent" onkeyup="searchParent()">
+
+<table id="parentTable">
+<thead>
+<tr>
+<th>Name</th>
+<th>Phone</th>
+<th>Email</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+<script src="parents.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>System Settings</title>
+<link rel="stylesheet" href="settings.css">
+</head>
+<body>
+
+<div class="container">
+<h1>System Settings</h1>
+
+<div class="card">
+<h3>School Information</h3>
+<input type="text" placeholder="School Name">
+<input type="text" placeholder="Address">
+</div>
+
+<div class="card">
+<h3>Attendance Settings</h3>
+<label><input type="checkbox"> Enable Attendance Lock</label>
+<br><br>
+<label><input type="checkbox"> Enable Parent Notifications</label>
+</div>
+
+<div class="card">
+<h3>Theme Settings</h3>
+<button onclick="changeTheme()">Toggle Theme</button>
+</div>
+
+<div id="message"></div>
+
+</div>
+
+<script src="settings.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Teacher Management</title>
+<link rel="stylesheet" href="teachers.css">
+</head>
+<body>
+<div class="container">
+<h1>Teacher Management</h1>
+
+<div class="form-box">
+<input type="text" id="teacherName" placeholder="Teacher Name">
+<input type="text" id="subject" placeholder="Subject">
+<button onclick="addTeacher()">Add Teacher</button>
+</div>
+
+<input type="text" id="searchTeacher" placeholder="Search Teacher" onkeyup="searchTeacher()">
+
+<table id="teacherTable">
+<thead>
+<tr>
+<th>Teacher Name</th>
+<th>Subject</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+
+<script src="teachers.js"></script>
+</body>
+</html>

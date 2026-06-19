@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Backup & Recovery</title>
+<link rel="stylesheet" href="backup.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Backup & Recovery Center</h1>
+
+<div class="card">
+<h3>Backup Students Data</h3>
+<button onclick="backupStudents()">Create Backup</button>
+</div>
+
+<div class="card">
+<h3>Backup Attendance Data</h3>
+<button onclick="backupAttendance()">Create Backup</button>
+</div>
+
+<div class="card">
+<h3>Restore System</h3>
+<button onclick="restoreSystem()">Restore Backup</button>
+</div>
+
+<div id="status"></div>
+
+</div>
+
+<script src="backup.js"></script>
+
+</body>
+</html>
