@@ -1,0 +1,2 @@
+const routes={login:'login.html',dashboard:'dashboard.html',students:'students.html',teachers:'teachers.html',attendance:'attendance.html',reports:'reports.html'};
+function navigate(route){window.location.href=routes[route];}
